@@ -1,4 +1,10 @@
 Welcome to the git-course-examples wiki!
 
-Get GitLab
->docker pull gitlab/gitlab-ce
+# Configuration
+## GitLab
+- Get the image and run it
+  
+    $ docker pull gitlab/gitlab-ce
+
+- open the web interface and set the password for user "root"
+- login as "root"
