@@ -2,7 +2,7 @@ Welcome to the git-course-examples wiki!
 
 # Configuration
 ## GitLab
-- Get the image and run it
+- Get the image and run it:
   
     $ docker pull gitlab/gitlab-ce
 
