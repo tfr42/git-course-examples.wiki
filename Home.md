@@ -8,3 +8,6 @@ Welcome to the git-course-examples wiki!
 
 - open the web interface and set the password for user "root"
 - login as "root"
+- create users
+- set the defaults
+- 
